@@ -1,0 +1,1 @@
+_Ultra Card · [Website](https://ultracard.io) · [Discord](https://discord.gg/6xVgHxzzBV) · [GitHub Issues](https://github.com/WJDDesigns/Ultra-Card/issues) · [HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=WJDDesigns&repository=Ultra-Card&category=plugin) · MIT licensed_
