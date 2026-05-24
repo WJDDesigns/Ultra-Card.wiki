@@ -63,6 +63,7 @@ Layout modules let you nest **rows / columns / modules** inside another module. 
 |---|---|
 | **[[Module-Horizontal]]** | Place modules side-by-side **inside** a column with flex alignment. |
 | **[[Module-Vertical]]** | Stack modules vertically with explicit alignment / gap. |
+| **[[Module-Stack]]** | Layer modules on top of each other with 9-point anchors, offsets, and z-index. |
 | **[[Module-Tabs]]** | Switchable tabbed sections, each containing its own modules. |
 | **[[Module-Accordion]]** | Collapsible header reveals nested modules. |
 | **[[Module-Popup]]** | Modal popup container — content lives inside, trigger lives outside. |

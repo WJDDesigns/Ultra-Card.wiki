@@ -54,21 +54,21 @@ Pro requires two pieces, both available in HACS:
 1. Visit **[UltraCard.io](https://ultracard.io)** and create an account.
 2. Subscribe (or use the free trial — varies by promo).
 
-### 2. Ultra Card Pro Cloud integration
+### 2. Ultra Card Connect integration
 
-The **integration** is a separate custom HA component that brokers communication between your HA instance and the cloud:
+The **integration** is a separate custom HA component that brokers communication between your HA instance and the cloud, and serves the **Ultra Card Hub** sidebar:
 
-1. **HACS → Integrations → Add custom repository** → `WJDDesigns/Ultra-Card-Pro-Cloud`, category **Integration**.
-2. Install **Ultra Card Pro Cloud**.
+1. **HACS → Integrations → Add custom repository** → `WJDDesigns/ultra-card-connect`, category **Integration**.
+2. Install **Ultra Card Connect**.
 3. **Restart Home Assistant**.
-4. **Settings → Devices & services → Add integration → Ultra Card Pro Cloud**.
+4. **Settings → Devices & services → Add integration → Ultra Card Connect**.
 5. Sign in with your UltraCard.io credentials.
 
 After sign-in:
 
 - The card editor shows your account in the top-right.
 - Pro modules are unlocked.
-- The **Ultra Card Hub** sidebar panel appears (served by the integration, not by HACS — it's why updating only the card doesn't update the Hub).
+- The **Ultra Card Hub** sidebar panel appears (served by the integration, not by HACS — it's why updating only the card doesn't update the Hub). See [[Ultra-Card-Hub]].
 - Cloud sync / backups / snapshots run in the background.
 
 ---

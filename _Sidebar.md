@@ -7,6 +7,7 @@
 #### Getting Started
 - [[Installation]]
 - [[Quick-Start]]
+- [[Ultra-Card-Hub]]
 - [[The-Editor]]
 - [[FAQ-and-Troubleshooting]]
 
@@ -46,6 +47,8 @@
   - [[Module-Solar-Analytics]]
   - [[Module-Energy-Display]]
   - [[Module-Grid]]
+  - [[Module-Battery-Monitor]]
+  - [[Module-Auto-Entities-List]]
 - **Interactive**
   - [[Module-Button]]
   - [[Module-Toggle]]
@@ -65,6 +68,7 @@
 - **Layout**
   - [[Module-Horizontal]]
   - [[Module-Vertical]]
+  - [[Module-Stack]]
   - [[Module-Tabs]]
   - [[Module-Accordion]]
   - [[Module-Popup]]
