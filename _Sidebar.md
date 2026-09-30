@@ -13,6 +13,7 @@
 
 #### Core Concepts
 - [[Layout-System]]
+- [[FreeSpace]]
 - [[Logic-and-Conditions]]
 - [[Templates-and-Jinja]]
 - [[Actions]]

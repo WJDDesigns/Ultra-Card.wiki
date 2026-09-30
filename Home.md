@@ -14,6 +14,7 @@
 | Build your first card | [[Quick-Start]] |
 | Understand the editor | [[The-Editor]] |
 | Use the Hub sidebar + in-panel docs | [[Ultra-Card-Hub]] |
+| Build a free-form dashboard view | [[FreeSpace]] |
 | Browse every module | [[Modules-Overview]] |
 | Show / hide modules conditionally | [[Logic-and-Conditions]] |
 | Use Jinja2 in module fields | [[Templates-and-Jinja]] |
@@ -30,6 +31,7 @@
 
 - **69 modules** across 7 categories (content, data, interactive, layout, media, input, Pro)
 - **Drag-and-drop layout** — rows, columns, and unlimited nesting
+- **FreeSpace** — free-form dashboard views (drag, resize, rotate, layer any card)
 - **4-tab module editor** — General, Actions, Logic, Design
 - **Native + 3rd-party card embedding** — Bubble Card, Mushroom, ApexCharts, etc.
 - **Conditional logic** — entity state, attribute, time, or Jinja2 templates
